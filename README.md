@@ -14,13 +14,19 @@ External **ESP**, **aimbot** and **triggerbot** with a **weapon HUD** for Roblox
 
 <div align="center">
 
-# 📊 Project Statistics
+## Project Statistics
 
-![Downloads](https://img.shields.io/github/downloads/USERNAME/REPOSITORY/total?style=for-the-badge&logo=github&label=Downloads&color=blue)
-![Releases](https://img.shields.io/github/v/release/USERNAME/REPOSITORY?style=for-the-badge&logo=github&label=Latest%20Release)
-![Release Count](https://img.shields.io/github/release-date/USERNAME/REPOSITORY?style=for-the-badge&logo=github&label=Last%20Release)
+<div align="center">
 
-![Views](https://komarev.com/ghpvc/?username=USERNAME&repo=REPOSITORY&style=for-the-badge&color=blue&label=Project%20Views)
+![Downloads](https://img.shields.io/github/downloads/Nexus007008/rivals-ext/total?style=for-the-badge&logo=github&label=Downloads)
+
+![Latest Release](https://img.shields.io/github/v/release/Nexus007008/rivals-ext?style=for-the-badge&logo=github&label=Latest%20Release)
+
+![Release Date](https://img.shields.io/github/release-date/Nexus007008/rivals-ext?style=for-the-badge&logo=github&label=Last%20Release)
+
+![Stars](https://img.shields.io/github/stars/Nexus007008/rivals-ext?style=for-the-badge&logo=github&label=Stars)
+
+[![Releases](https://img.shields.io/badge/View-All%20Releases-blue?style=for-the-badge&logo=github)](https://github.com/Nexus007008/rivals-ext/releases)
 
 </div>
 
