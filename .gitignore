@@ -1,0 +1,32 @@
+# build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.bmp.tmp
+
+# local / machine specific
+_build_env.bat
+*.user
+.vs/
+*.vcxproj*
+*.sln
+
+# diagnostics output
+panel_test.bmp
+panel_preview.png
+inv.txt
+wiki_weapons.html
+temp_probe.bin
+
+# image caches (re-downloadable with tools/fetch_wiki.py / fetch_icons.py)
+art_src/
+art_wiki/
+
+# python
+__pycache__/
+*.pyc
