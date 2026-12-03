@@ -12,6 +12,20 @@ External **ESP**, **aimbot** and **triggerbot** with a **weapon HUD** for Roblox
 **Releases:** <https://github.com/Nexus007008/rivals-ext/releases> ·
 **Issues:** <https://github.com/Nexus007008/rivals-ext/issues>
 
+<div align="center">
+
+# 📊 Project Statistics
+
+![Downloads](https://img.shields.io/github/downloads/USERNAME/REPOSITORY/total?style=for-the-badge&logo=github&label=Downloads&color=blue)
+![Releases](https://img.shields.io/github/v/release/USERNAME/REPOSITORY?style=for-the-badge&logo=github&label=Latest%20Release)
+![Release Count](https://img.shields.io/github/release-date/USERNAME/REPOSITORY?style=for-the-badge&logo=github&label=Last%20Release)
+
+![Views](https://komarev.com/ghpvc/?username=USERNAME&repo=REPOSITORY&style=for-the-badge&color=blue&label=Project%20Views)
+
+</div>
+
+---
+
 The whole thing is a single process that opens the Roblox client with
 `PROCESS_VM_READ`, reads the scene graph, and paints a click-through GDI
 overlay on top of the game. Aim and trigger go out as real mouse input
