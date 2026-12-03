@@ -310,6 +310,8 @@ alpha channel.
 `rivals-ext.exe --icons` prints the resolved weapon for a list of probe names;
 `rivals-ext.exe --panel` renders the HUD without a running game.
 
+![All 55 weapons](docs/icons.png)
+
 ---
 
 ## Project layout

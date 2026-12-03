@@ -30,3 +30,4 @@ art_wiki/
 # python
 __pycache__/
 *.pyc
+tools/publish_release.ps1
