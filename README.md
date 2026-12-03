@@ -26,7 +26,9 @@ External **ESP**, **aimbot** and **triggerbot** with a **weapon HUD** for Roblox
 
 ![Stars](https://img.shields.io/github/stars/Nexus007008/rivals-ext?style=for-the-badge&logo=github&label=Stars)
 
-[![Releases](https://img.shields.io/badge/View-All%20Releases-blue?style=for-the-badge&logo=github)](https://github.com/Nexus007008/rivals-ext/releases)
+![Project Views](https://komarev.com/ghpvc/?username=Nexus007008-rivals-ext&label=Project%20Views&color=blue&style=for-the-badge)
+
+[![All Releases](https://img.shields.io/badge/View-All%20Releases-blue?style=for-the-badge&logo=github)](https://github.com/Nexus007008/rivals-ext/releases)
 
 </div>
 
