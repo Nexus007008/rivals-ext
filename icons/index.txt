@@ -1,0 +1,56 @@
+# key	display	file	weapon	category
+BattleAxe	Battle Axe	BattleAxe.bmp	Battle Axe	Melee
+Chainsaw	Chainsaw	Chainsaw.bmp	Chainsaw	Melee
+Fists	Fists	Fists.bmp	Fists	Melee
+GlastShard	Glast Shard	GlastShard.bmp	Glast Shard	Melee
+Katana	Katana	Katana.bmp	Katana	Melee
+Knife	Knife	Knife.bmp	Knife	Melee
+Maul	Maul	Maul.bmp	Maul	Melee
+RiotShield	Riot Shield	RiotShield.bmp	Riot Shield	Melee
+Scythe	Scythe	Scythe.bmp	Scythe	Melee
+Spear	Spear	Spear.bmp	Spear	Melee
+Trowel	Trowel	Trowel.bmp	Trowel	Melee
+AssaultRifle	Assault Rifle	AssaultRifle.bmp	Assault Rifle	Primary
+Bow	Bow	Bow.bmp	Bow	Primary
+BurstRifle	Burst Rifle	BurstRifle.bmp	Burst Rifle	Primary
+Crossbow	Crossbow	Crossbow.bmp	Crossbow	Primary
+Distortion	Distortion	Distortion.bmp	Distortion	Primary
+EnergyRifle	Energy Rifle	EnergyRifle.bmp	Energy Rifle	Primary
+Flamethrower	Flamethrower	Flamethrower.bmp	Flamethrower	Primary
+GrenadeLauncher	Grenade Launcher	GrenadeLauncher.bmp	Grenade Launcher	Primary
+Gunblade	Gunblade	Gunblade.bmp	Gunblade	Primary
+Minigun	Minigun	Minigun.bmp	Minigun	Primary
+PaintballGun	Paintball Gun	PaintballGun.bmp	Paintball Gun	Primary
+Permafrost	Permafrost	Permafrost.bmp	Permafrost	Primary
+RPG	RPG	RPG.bmp	RPG	Primary
+Scepter	Scepter	Scepter.bmp	Scepter	Primary
+Shotgun	Shotgun	Shotgun.bmp	Shotgun	Primary
+Sniper	Sniper	Sniper.bmp	Sniper	Primary
+Wildcat	Wildcat	Wildcat.bmp	Wildcat	Primary
+Daggers	Daggers	Daggers.bmp	Daggers	Secondary
+EnergyPistols	Energy Pistols	EnergyPistols.bmp	Energy Pistols	Secondary
+Exogun	Exogun	Exogun.bmp	Exogun	Secondary
+FlareGun	Flare Gun	FlareGun.bmp	Flare Gun	Secondary
+GlassCannon	Glass Cannon	GlassCannon.bmp	Glass Cannon	Secondary
+Handgun	Handgun	Handgun.bmp	Handgun	Secondary
+Revolver	Revolver	Revolver.bmp	Revolver	Secondary
+Shorty	Shorty	Shorty.bmp	Shorty	Secondary
+Slingshot	Slingshot	Slingshot.bmp	Slingshot	Secondary
+Spray	Spray	Spray.bmp	Spray	Secondary
+Uzi	Uzi	Uzi.bmp	Uzi	Secondary
+Warper	Warper	Warper.bmp	Warper	Secondary
+Elixir	Elixir	Elixir.bmp	Elixir	Utility
+Flashbang	Flashbang	Flashbang.bmp	Flashbang	Utility
+FreezeRay	Freeze Ray	FreezeRay.bmp	Freeze Ray	Utility
+Grappler	Grappler	Grappler.bmp	Grappler	Utility
+Grenade	Grenade	Grenade.bmp	Grenade	Utility
+Holodome	Holodome	Holodome.bmp	Holodome	Utility
+JumpPad	Jump Pad	JumpPad.bmp	Jump Pad	Utility
+Medkit	Medkit	Medkit.bmp	Medkit	Utility
+Molotov	Molotov	Molotov.bmp	Molotov	Utility
+RNGDice	RNG Dice	RNGDice.bmp	RNG Dice	Utility
+Satchel	Satchel	Satchel.bmp	Satchel	Utility
+SmokeGrenade	Smoke Grenade	SmokeGrenade.bmp	Smoke Grenade	Utility
+SubspaceTripmine	Subspace Tripmine	SubspaceTripmine.bmp	Subspace Tripmine	Utility
+WarHorn	War Horn	WarHorn.bmp	War Horn	Utility
+Warpstone	Warpstone	Warpstone.bmp	Warpstone	Utility
