@@ -1,7 +1,16 @@
 # rivals-ext
 
+[![build](https://github.com/Nexus007008/rivals-ext/actions/workflows/build.yml/badge.svg)][ci]
+[![license](https://img.shields.io/github/license/Nexus007008/rivals-ext)](LICENSE)
+[![platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6)][repo]
+[![last commit](https://img.shields.io/github/last-commit/Nexus007008/rivals-ext)][repo]
+
 External **ESP**, **aimbot** and **triggerbot** with a **weapon HUD** for Roblox
 *RIVALS* — written in C++17, no injection, no hooks, no DLL.
+
+**Repo:** <https://github.com/Nexus007008/rivals-ext> ·
+**Releases:** <https://github.com/Nexus007008/rivals-ext/releases> ·
+**Issues:** <https://github.com/Nexus007008/rivals-ext/issues>
 
 The whole thing is a single process that opens the Roblox client with
 `PROCESS_VM_READ`, reads the scene graph, and paints a click-through GDI
@@ -56,16 +65,30 @@ anyway.
 
 ## Quick start
 
+### Get the binary
+
+Prebuilt x64 build with the icon folder attached:
+**<https://github.com/Nexus007008/rivals-ext/releases/latest>**
+
+Unpack the zip, keep `rivals-ext.exe`, `offsets.ini` and `icons/` together,
+then jump to *Run*.
+
+### Build from source
+
 ```
-git clone <repo>
+git clone https://github.com/Nexus007008/rivals-ext.git
 cd rivals-ext
 build.bat
 ```
 
+`build.bat` finds `vcvars64.bat` through `vswhere` even when you are not in a
+Developer prompt. Output is `rivals-ext.exe` next to `icons/`.
+
+### Run
+
 Start Roblox, join a RIVALS match, then:
 
 ```
-Start.bat          :: not part of this repo - just run the exe as admin
 rivals-ext.exe
 ```
 
@@ -344,6 +367,10 @@ icon fixes and cleaner detection of the weapon container in other RIVALS modes.
 Please keep the code style (C++17, no exceptions, no new third-party libs) and
 run `rivals-ext.exe --icons` + `--panel` before opening a PR.
 
+* Issues: <https://github.com/Nexus007008/rivals-ext/issues>
+* Pull requests: <https://github.com/Nexus007008/rivals-ext/pulls>
+* Clone: `git clone https://github.com/Nexus007008/rivals-ext.git`
+
 ## Credits
 
 * Weapon names/artwork: [RIVALS Wiki](https://robloxrivals.fandom.com/wiki/Weapons)
@@ -353,3 +380,7 @@ run `rivals-ext.exe --icons` + `--panel` before opening a PR.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+[repo]: https://github.com/Nexus007008/rivals-ext
+[ci]: https://github.com/Nexus007008/rivals-ext/actions/workflows/build.yml
+[releases]: https://github.com/Nexus007008/rivals-ext/releases
