@@ -1,2 +1,12 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# normalise text, keep binaries untouched
+* text=auto eol=lf
+
+*.bmp   binary
+*.png   binary
+*.webp  binary
+*.ini   text eol=crlf
+*.bat   text eol=crlf
+*.cpp   text eol=lf
+*.hpp   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
