@@ -1,0 +1,41 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  msvc:
+    name: MSVC x64
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up MSVC
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Compile
+        shell: cmd
+        run: >
+          cl /nologo /std:c++17 /EHsc /O2 /W3 /D_CRT_SECURE_NO_WARNINGS main.cpp
+          /Fe:rivals-ext.exe
+          /link user32.lib gdi32.lib psapi.lib advapi32.lib shell32.lib
+
+      - name: Smoke test (icon index)
+        shell: cmd
+        run: |
+          set RIVALS_NOELEV=1
+          rivals-ext.exe --icons
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rivals-ext-x64
+          path: |
+            rivals-ext.exe
+            offsets.ini
+            icons/
+          if-no-files-found: error
