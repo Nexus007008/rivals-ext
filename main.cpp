@@ -270,6 +270,7 @@ int main(int argc, char** argv) {
 
     printf("============================================\n");
     printf(" rivals-ext  |  external ESP + aimbot\n");
+    printf(" https://github.com/Nexus007008/rivals-ext\n");
     printf("============================================\n");
 
     DWORD forcedPid = 0;
