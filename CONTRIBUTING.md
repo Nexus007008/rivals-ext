@@ -1,6 +1,13 @@
 # Contributing
 
+Repo: <https://github.com/Nexus007008/rivals-ext>
+
 Thanks for wanting to help. A few ground rules keep this small and reviewable.
+
+```
+git clone https://github.com/Nexus007008/rivals-ext.git
+cd rivals-ext
+```
 
 ## What is useful
 
