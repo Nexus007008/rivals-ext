@@ -24,7 +24,7 @@ This issue is known and will be addressed in a future update.
 
 🎒 INVENTORY DISPLAY
 
-The Inventory Display feature is currently NOT IMPLEMENTED / NOT AVAILABLE in v0.1.0.
+The Inventory Display feature is currently NOT AVAILABLE in v0.1.0.
 
 ## Project Statistics
 
