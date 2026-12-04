@@ -125,6 +125,28 @@ Start Roblox, join a RIVALS match, then:
 ```
 rivals-ext.exe
 ```
+📦 Required Files – Release v0.1.0
+
+The following files and folders are required for the application to work correctly:
+
+Required
+
+* rivals-ext.exe – Main application executable
+* offsets.ini – Required offsets configuration
+* icons/ – Inventory icon files
+* index.txt – Inventory item index
+* alias.txt – Item alias definitions
+* All .bmp files – Required image assets
+
+Optional
+
+* Start.bat – Convenient startup script
+
+Not Required
+
+* README.txt – Documentation only
+
+Important: Keep the required files in their original directory structure. Missing files may cause certain features to stop working.
 
 The exe **re-launches itself elevated** via `ShellExecuteW(runas)` — Roblox runs
 with a higher integrity level, and Windows silently drops injected input from a
