@@ -20,9 +20,11 @@ The Triggerbot is currently NOT FUNCTIONAL in version v0.1.0.
 
 This issue is known and will be addressed in a future update.
 
-ESP and Aimbot are not affected by this issue.
+⸻
 
-<div align="center">
+🎒 INVENTORY DISPLAY
+
+The Inventory Display feature is currently NOT IMPLEMENTED / NOT AVAILABLE in v0.1.0.
 
 ## Project Statistics
 
