@@ -12,7 +12,15 @@ External **ESP**, **aimbot** and **triggerbot** with a **weapon HUD** for Roblox
 **Releases:** <https://github.com/Nexus007008/rivals-ext/releases> ·
 **Issues:** <https://github.com/Nexus007008/rivals-ext/issues>
 
-⚠️ Known Issue: The Triggerbot is currently not working in version v0.1.0. This issue will be addressed in a future release.
+⚠️ IMPORTANT NOTICE
+
+TRIGGERBOT NOT WORKING IN v0.1.0
+
+The Triggerbot is currently NOT FUNCTIONAL in version v0.1.0.
+
+This issue is known and will be addressed in a future update.
+
+ESP and Aimbot are not affected by this issue.
 
 <div align="center">
 
